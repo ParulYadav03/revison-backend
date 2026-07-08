@@ -13,7 +13,10 @@
   "author": "parul",
   "license": "ISC",
   "dependencies": {
+    "cors": "^2.8.6",
     "dotenv": "^17.4.2",
-    "express": "^5.2.1"
+    "express": "^5.2.1",
+    "mongoose": "^9.7.4",
+    "moongoose": "^0.0.5"
   }
 }
